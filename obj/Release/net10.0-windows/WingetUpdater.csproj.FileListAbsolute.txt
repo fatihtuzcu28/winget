@@ -1,0 +1,14 @@
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\bin\Release\net10.0-windows\WingetUpdater.exe
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\bin\Release\net10.0-windows\WingetUpdater.deps.json
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\bin\Release\net10.0-windows\WingetUpdater.runtimeconfig.json
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\bin\Release\net10.0-windows\WingetUpdater.dll
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\bin\Release\net10.0-windows\WingetUpdater.pdb
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\obj\Release\net10.0-windows\WingetUpdater.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\obj\Release\net10.0-windows\WingetUpdater.AssemblyInfoInputs.cache
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\obj\Release\net10.0-windows\WingetUpdater.AssemblyInfo.cs
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\obj\Release\net10.0-windows\WingetUpdater.csproj.CoreCompileInputs.cache
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\obj\Release\net10.0-windows\WingetUpdater.dll
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\obj\Release\net10.0-windows\refint\WingetUpdater.dll
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\obj\Release\net10.0-windows\WingetUpdater.pdb
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\obj\Release\net10.0-windows\WingetUpdater.genruntimeconfig.cache
+D:\Programlar\Yapılan Programlar\winget\WingetUpdater\obj\Release\net10.0-windows\ref\WingetUpdater.dll
