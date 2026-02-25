@@ -2,6 +2,10 @@
 
 Winget Seçmeli Güncelleme Aracı, Windows Paket Yöneticisi (`winget`) için geliştirilmiş basit, hızlı ve kullanıcı dostu bir grafiksel arayüzdür (GUI). Bu araç sayesinde bilgisayarınızda güncellenmeyi bekleyen programları kolayca listeleyebilir, sadece istediklerinizi seçerek güncelleyebilir veya güncellemek istemediklerinizi gizleyebilirsiniz.
 
+## 🖥️ Ekran Görüntüsü
+
+![Açıklama Metni](screen.png)
+
 ## 🚀 Özellikler (Features)
 
 - **Seçmeli Güncelleme:** Komut satırında tek tek güncellemek yerine, güncellenebilir programların listesini görerek sadece istediklerinizi seçip güncelleyin.
