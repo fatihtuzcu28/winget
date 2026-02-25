@@ -25,7 +25,7 @@ Winget Seçmeli Güncelleme Aracı, Windows Paket Yöneticisi (`winget`) için g
 Projeyi klonlayın veya indirin. Visual Studio veya .NET CLI kullanarak projeyi derleyebilirsiniz:
 
 ```bash
-git clone https://github.com/fatihtuzcu28/winget.git
+git clone https://github.com/fatihtuzcu28/Winget_Update_Tool.git
 cd winget
 dotnet build
 dotnet run
